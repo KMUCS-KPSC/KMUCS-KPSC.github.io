@@ -5,6 +5,7 @@ excerpt: "KPSC 동아리 성과"
 toc: true
 ---
 
+
 ## 참가 대회
 
 - ICPC - International Collegiate Programming Contest
@@ -15,30 +16,53 @@ toc: true
 - 국민대학교 교내 알고리즘 경진대회
 
 
+## 2026
+
+| 대회명 | 팀명 | 팀 멤버 | # |
+| --- | --- | --- | --- |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2026/regional/scoreboard/) | teamname | 주감동, 장근서, 최우혁 | 전체 30위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2026/regional/scoreboard/) | high5lander | 장우성, 강승민, 신찬영 | 전체 36위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2026/regional/scoreboard/) | Nokia Iphone Fold 13 in. | 강현준, 성도윤, 배시현 | 전체 39위 |
+| [UCPC 2026 본선](https://static.ucpc.me/archive/ucpc/ucpc-2026/final/scoreboard/) | 홀로라이브 6기생 카자마 이로하 지금바로 유튜브에 검색 | 신찬영, 강승민, 장우성 | 41위 |
+| [UCPC 2026 본선](https://static.ucpc.me/archive/ucpc/ucpc-2026/final/scoreboard/) | 팀명먼가요 | 주감동, 장근서 외 1명 | 45위 |
+| [2026 KPSC Autumn Algorithm Challenge Open Contest](https://www.doj.kr/ko/contests/kpsc2026-open) | - | | 오픈 대회 개최 |
+| [2026 Centroid Cup Open Contest](https://www.doj.kr/ko/contests/centroid2026) | - | | 연합 오픈 대회 개최 |
+| [2026 KPSC Spring Algorithm Challenge](https://kpsc-archive.vercel.app/contest.html?slug=Spring%20Algorithm%20Challenge) | - | | 대회 개최 |
+
 ## 2025
 
 | 대회명                                                                                        | 팀명               | 팀 멤버 | #               |
 | --------------------------------------------------------------------------------------------- | ------------------ | ------- | ----------------|
-| [2025 KPSC Summer Algorithm Challenge Open Contest ](https://www.acmicpc.net/contest/view/1552) | -                  |         | 대회 개최  |
-| [2025 Centroid Cup Open Contest](https://www.acmicpc.net/contest/view/1556) | -                  |         | 연합 대회 개최  |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2025/regional/scoreboard/) | 541 | 주감동, 김채완, 장근서 | 전체 29위 |
+| [UCPC 2025 본선](https://static.ucpc.me/archive/ucpc/ucpc-2025/final/scoreboard/) | 팀명뭐하지 | 김채완 외 2명 | 30위 |
+| [UCPC 2025 본선](https://static.ucpc.me/archive/ucpc/ucpc-2025/final/scoreboard/) | 한성대우리게임장2마이마이채보연구단 | 박성훈, 장우성 외 1명 | 54위 |
+| [2025 KPSC Summer Algorithm Challenge](https://kpsc-archive.vercel.app/contest.html?slug=2025sac) | -                  |         | 대회 개최  |
+| [2025 Centroid Cup](https://kpsc-archive.vercel.app/contest.html?slug=2025centroid) | -                  |         | 연합 대회 개최  |
 
 ## 2024
 
 | 대회명                                                                                        | 팀명               | 팀 멤버 | #               |
 | --------------------------------------------------------------------------------------------- | ------------------ | ------- | ----------------|
-| [KPSC Welcome Contest 2024](https://www.acmicpc.net/contest/view/1283) | -                  |         | 대회 개최  |
-| [2024 국민대학교 & 중앙대학교 연합 프로그래밍 경진대회](https://www.acmicpc.net/contest/view/1407) | -                  |         | 연합 대회 개최  |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2024/regional/scoreboard/) | GAME | 서진형, 장근서, 권용재 | 전체 65위 |
+| [KPSC Welcome Contest 2024](https://kpsc-archive.vercel.app/contest.html?slug=wc2024) | -                  |         | 대회 개최  |
+| [2024 국민대학교 & 중앙대학교 연합 프로그래밍 경진대회](https://kpsc-archive.vercel.app/contest.html?slug=2024kcpc) | -                  |         | 연합 대회 개최  |
 
 ## 2023
 
 | 대회명                                                                                        | 팀명               | 팀 멤버 | #               |
 | --------------------------------------------------------------------------------------------- | ------------------ | ------- | ----------------|
-| [2023 국민대학교 & 중앙대학교 프로그래밍 경진대회](https://www.acmicpc.net/contest/view/1100) | -                  |         | 연합 대회 개최  |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2023/regional/scoreboard/) | Mid Yuumi | 김채완, 김태우, 노형준 | 전체 51위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2023/regional/scoreboard/) | KookBab | 장우성, 박성훈, 서진형 | 전체 53위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/2023/regional/scoreboard/) | ScratchMaster | 최성훈, 하영재, 곽민성 | 전체 70위 |
+| [2023 국민대학교 & 중앙대학교 연합 프로그래밍 경진대회](https://kpsc-archive.vercel.app/contest.html?slug=2023kcpc) | -                  |         | 연합 대회 개최  |
 
 ## 2022
 
 | 대회명                                                                                             | 팀명               | 팀 멤버                                                                                                       | #                                          |
 | -------------------------------------------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/20221119/scoreboard/) | alphaka | 주감동, 김유진, 이상래 | 전체 21위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/20221119/scoreboard/) | Taste Why Frame v3 | 손강민, 윤상건, 서형빈 | 전체 38위 |
+| [ICPC Seoul Regional 본선](https://static.icpckorea.net/20221119/scoreboard/) | Mozalla Firefly | 오정규, 윤여민, 박윤재 | 전체 55위 |
 | [ACM-ICPC Asia Seoul Regional Contest](http://static.icpckorea.net/20221119/scoreboard/)           | FastIO             | [김태우](http://boj.kr/ktw020406), [최호경](http://boj.kr/herdson), [한창훈](http://boj.kr/noye)              | 24 / 71 (국민대 참가팀 중: 2/4)            |
 | [ICPC Seoul Regional Preliminary Contest](http://static.icpckorea.net/2022/scoreboard_preliminary) | FastIO             | [김태우](http://boj.kr/ktw020406), [최호경](http://boj.kr/herdson), [한창훈](http://boj.kr/noye)              | 33 / 353 (국민대 참가팀 중: 1/9), 본선진출 |
 | [제6회 천하제일 코딩대회 예선](https://www.acmicpc.net/contest/view/821)                           | -                  | [심준](http://boj.kr/u/wesley2003)                                                                            | 문제출제                                   |
@@ -50,9 +74,7 @@ toc: true
 | 대회명                                                                                              | 팀명               | 팀 멤버                                                                                                       | #                                                  |
 | --------------------------------------------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | [ICPC Seoul Regional Preliminary Contest](http://static.icpckorea.net/2021/scoreboard_preliminary/) | Taste Why Frame v2 | [김상홍](http://boj.kr/u/bconfiden2), [서형빈](http://boj.kr/u/antifly55), [윤상건](http://boj.kr/u/ggj06281) | 45 / 301 (국민대 참가팀 중: 1 / 7), 본선진출       |
-| [ICPC Seoul Regional Preliminary Contest](http://static.icpckorea.net/2021/scoreboard_preliminary/) | Persea Gratissima  | [임준혁](http://boj.kr/u/onejajae), [최호경](http://boj.kr/u/herdson), [한정택](http://boj.kr/u/singularis7)  | 52 / 301 (국민대 참가팀 중: 2 / 7), ~~본선진출~~\* |
 
-- \*: 본선진출했지만 팀원 사정에 의해 참가 포기
 
 ## 2020
 
