@@ -5,54 +5,74 @@ excerpt: "KPSC 동아리 대회"
 toc: true
 ---
 
-[동아리 대회 Repository](https://github.com/KMUCS-KPSC/Welcome-Contest)
-
-## 개요
-
-KPSC 동아리에서 개최하는 알고리즘 경시 대회입니다. 신입 부원 환영 및 모집을 위한 대회를 개최하거나 각자의 실력을 겨루기 위한 대회를 개최합니다.
-
-## 규칙
-
-- 각 팀은 문제 풀이 결과에 따라 해결한 문제 수와 페널티라는 점수를 가집니다.
-- 각 팀의 페널티는 해결한 문제들에 대해 아래 식으로 얻어진 개별 페널티의 총합입니다.
-  - (처음으로 정답 판정을 받은 소스의 제출 시각 − 대회 시작시각) + (정답 판정을 받기 전에 제출한 오답 소스 제출 횟수) × 20
-- 순위는 아래 조건을 순차적으로 적용해 상위에 있는 조건을 먼저 만족한 팀이 더 높은 순위를 가집니다.
-  - 해결한 문제 수가 더 많은 팀
-  - 페널티의 총합이 더 적은 팀
-  - 마지막으로 정답 판정을 받은 소스의 제출시각이 더 빠른 팀
-
-## 사용 가능 언어
-
-- C (C11)
-- C++ (C++14)
-- Java (OpenJDK 11.0.5)
-
-## 답안 제출 주의사항
-
-- ICPC와 같이 언어별 추가 시간과 추가 메모리는 제공되지 않습니다.
-- 각 문제는 동일한 사양의 여러 컴퓨터중 하나에서 여러 testcase를 사용하여 채점됩니다.
-- 채점결과
-  - No – Compiler-Error: 정상적으로 컴파일되지 않았음
-  - No – Run-Error: 컴파일되고 실행되었으나, 실행도중에 비정상적으로 종료됨
-  - No – Time-limit Exceeded: 특정 테스트 케이스에 대해 주어진 제한시간 안에 정상적으로 종료되지 않음
-  - No – No Output: 실행 중 어떤 값도 출력하지 않았음
-  - No – Too-Late: 대회가 끝나고 제출을 하였음
-  - No – Wrong Answer: 컴파일되고 실행되어 특정 테스트 케이스에 대해 제한시간 안에 종료되었으나, 옳은 답을 출력하지 않았음
-  - Correct: 정답
-- 프로그램은 단일 쓰레드만을 사용해야 하며, 표준 입출력(Standard input/output)을 제외한 파일 I/O, 네트워킹 등의 system call은 사용할 수 없습니다.
-- 프로그램은 정답을 표준 출력(standard output)에 출력한 뒤, 정상적으로 프로세스가 종료되어야 합니다. 이는 return code가 0 이어야 함을 의미합니다. 이외의 exit code는 Runtime Error로 간주됩니다.
-- 채점과 대회 진행을 고의적으로 방해하는 프로그램을 제출하는 경우에는 실격될 수 있습니다.
-
-## 주의사항
-
-- 팀원이 아닌 사람과 대회 문제에 대해 어떤 형태로든 커뮤니케이션하는 것은 부정행위입니다. 적발되는 경우에는 실격되며 일정기간동안 대회 참가가 제한됩니다.
-- 같은 팀원이 아닌 사람에게 대회용 계정의 정보를 공유해서는 안 됩니다. 적발되는 경우에는 실격되며 일정기간동안 대회 참가가 제한됩니다.
-- 대회가 종료된 후, 소스코드 표절검사가 진행됩니다. 표절이 발견된 경우 관련 팀들은 실격되며 일정기간동안 대회 참가가 제한됩니다.
-- **사전 안내에 따라** 대회 중에는 프로그래밍 언어별 공식 Reference Site 와 대회 홈페이지를 제외한 웹사이트 및 인터넷 사용은 일체 허용되지 않을 수 있습니다.
-- **사전 안내에 따라** 사용할 컴퓨터에 미리 프로그램 작성에 사용할 수 있는 함수, 라이브러리, 예제 코드를 저장해서는 안될 수 있습니다.
-- 기타 명시되지 않은 사항은 운영진의 판단에 따라 결정할 수 있습니다.
+[KPSC 대회 아카이브](https://kpsc-archive.vercel.app/) | [이전 동아리 대회 페이지](/club-contests-archive/)
 
 ## 역대 대회
+
+### 2026
+
+- 2026 KPSC Autumn Algorithm Challenge
+  - 오픈 콘테스트: 11/28(토) 18시 ~ 21시
+  - [오픈 콘테스트](https://www.doj.kr/ko/contests/kpsc2026-open)
+  - [오픈 콘테스트 결과](https://www.doj.kr/ko/contests/kpsc2026-open/standings)
+  - [에디토리얼](https://doj.kr/api/category-attachments/cmx31e5pw22mfnagbufsio729)
+
+- 2026 Centroid Cup
+  - 오픈 콘테스트: 9/12(토) 18시 30분 ~ 22시 30분
+  - [오픈 콘테스트](https://www.doj.kr/ko/contests/centroid2026)
+  - [오픈 콘테스트 결과](https://www.doj.kr/ko/contests/centroid2026/standings)
+  - [에디토리얼](https://doj.kr/api/category-attachments/cmtyh6rkv0052qzfn2dlggpvc)
+
+- 2026 KPSC Spring Algorithm Challenge
+  - 날짜: 4/4(토) 13시 ~ 17시
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=Spring%20Algorithm%20Challenge)
+  - [문제지](https://kpsc-archive.vercel.app/contests/contest-56705/attachments/2026%20KPSC%20Spring%20Algorithm%20Challenge%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf)
+  - [에디토리얼](https://kpsc-archive.vercel.app/contests/contest-56705/attachments/2026%20KPSC%20Spring%20Algorithm%20Challenge%20%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC.pdf)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-56705/attachments/2026%20KPSC%20Spring%20Algorithm%20Challenge%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-56705/attachments/2026%20KPSC%20Spring%20Algorithm%20Challenge%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+
+### 2025
+
+- 2025 Centroid Cup
+  - 날짜: 9/27(토) 13시 ~ 17시
+  - 국민대학교·아주대학교·인하대학교·중앙대학교 연합 대회
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=2025centroid)
+  - [문제지](https://kpsc-archive.vercel.app/contests/contest-51484/attachments/3.%202025%20Centroid%20Cup%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf)
+  - [에디토리얼](https://kpsc-archive.vercel.app/contests/contest-51484/attachments/2025%20Centroid%20Cup%20Open%20Contest%20%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC.pdf)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-51484/attachments/2025%20Centroid%20Cup%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-51484/attachments/2025%20Centroid%20Cup%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+
+- 2025 KPSC Summer Algorithm Challenge
+  - 날짜: 6/21(토) 14시 ~ 18시
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=2025sac)
+  - [문제지](https://kpsc-archive.vercel.app/contests/contest-49612/attachments/3.%202025%20KPSC%20Summer%20Algorithm%20%EB%8C%80%ED%9A%8C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf)
+  - [에디토리얼](https://kpsc-archive.vercel.app/contests/contest-49612/attachments/2025%20KPSC%20SAC%20Editorial.pdf)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-49612/attachments/2025%20KPSC%20Summer%20Algorithm%20Challenge%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-49612/attachments/2025%20KPSC%20Summer%20Algorithm%20Challenge%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+
+### 2024
+
+- 2024 국민대학교 & 중앙대학교 연합 프로그래밍 경진대회
+  - 날짜: 11/30(토) 14시 ~ 18시
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=2024kcpc)
+  - [문제지](https://kpsc-archive.vercel.app/contests/contest-44593/attachments/2024%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%26%20%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90%20%EC%97%B0%ED%95%A9%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf)
+  - [에디토리얼](https://kpsc-archive.vercel.app/contests/contest-44593/attachments/2024%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%26%20%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90%20%EC%97%B0%ED%95%A9%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20%EC%97%90%EB%94%94%ED%86%A0%EB%A6%AC%EC%96%BC.pdf)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-44593/attachments/2024%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%26%20%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-44593/attachments/2024%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%26%20%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+
+- KPSC Welcome Contest 2024
+  - 날짜: 5/11(토) 13시 ~ 16시
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=wc2024)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-40677/attachments/KPSC%20Welcome%20Contest%202024%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-40677/attachments/KPSC%20Welcome%20Contest%202024%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+
+### 2023
+
+- 2023 국민대학교 & 중앙대학교 연합 프로그래밍 경진대회
+  - 날짜: 9/16(토) 14시 ~ 17시
+  - [대회 자료](https://kpsc-archive.vercel.app/contest.html?slug=2023kcpc)
+  - [본대회 결과](https://kpsc-archive.vercel.app/contests/contest-35823/attachments/2023%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%20%EC%BD%98%ED%85%8C%EC%8A%A4%ED%8A%B8%20Onsite%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
+  - [오픈 콘테스트 결과](https://kpsc-archive.vercel.app/contests/contest-35823/attachments/2023%20%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%26%20%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20Open%20%EC%8A%A4%EC%BD%94%EC%96%B4%EB%B3%B4%EB%93%9C.pdf)
 
 ### 2021
 
